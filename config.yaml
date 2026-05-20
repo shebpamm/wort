@@ -1,0 +1,7 @@
+applications:
+  - name: chrome
+    matcher:
+      class: Google-chrome
+    affinity:
+      workspace: 0
+      monitor: largest
