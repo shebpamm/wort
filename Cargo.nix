@@ -25,7 +25,7 @@ args@{
   cargoConfig ? {},
 }:
 let
-  nixifiedLockHash = "45b0a7924c0bc35a691809fce984d32b9e8048f9ab160f73eb0dae3fe45c53c3";
+  nixifiedLockHash = "b7248b41ac2349d45267ca0f092b0768ae486cc5d6a28282fdffaaf512f44d82";
   workspaceSrc = if args.workspaceSrc == null then ./. else args.workspaceSrc;
   currentLockHash = builtins.hashFile "sha256" (workspaceSrc + /Cargo.lock);
   lockHashIgnored = if ignoreLockHash
@@ -1842,6 +1842,7 @@ in
     dependencies = {
       clap = (rustPackages."registry+https://github.com/rust-lang/crates.io-index".clap."4.6.1" { inherit profileName; }).out;
       figment = (rustPackages."registry+https://github.com/rust-lang/crates.io-index".figment."0.10.19" { inherit profileName; }).out;
+      serde = (rustPackages."registry+https://github.com/rust-lang/crates.io-index".serde."1.0.228" { inherit profileName; }).out;
       zbus = (rustPackages."registry+https://github.com/rust-lang/crates.io-index".zbus."5.15.0" { inherit profileName; }).out;
     };
   });

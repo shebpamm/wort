@@ -8,4 +8,5 @@ license = "MIT"
 [dependencies]
 clap = { version = "4.5.61", features = ["derive"] }
 figment = { version = "0.10.19", features = ["toml", "env", "json", "yaml"] }
+serde = { version = "1.0.228", features = ["derive"] }
 zbus = "5.12.0"
