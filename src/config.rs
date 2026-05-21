@@ -1,4 +1,3 @@
-use clap::Parser;
 use figment::{
     Figment,
     providers::{Env, Format, Serialized, Toml, Yaml},
