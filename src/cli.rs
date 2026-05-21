@@ -6,15 +6,18 @@ static ARGS: OnceLock<Args> = OnceLock::new();
 #[derive(Parser, Debug)]
 pub struct Args {
     #[clap(subcommand)]
-    command: Command,
+    pub command: Commands,
+}
+
+#[derive(Parser, Debug)]
+pub struct ApplyArgs {
+    #[clap(long)]
+    pub dry_run: bool,
 }
 
 #[derive(Subcommand, Debug)]
-pub enum Command {
-    Apply {
-        #[clap(long)]
-        dry_run: bool,
-    },
+pub enum Commands {
+    Apply(ApplyArgs),
 }
 
 impl Args {
