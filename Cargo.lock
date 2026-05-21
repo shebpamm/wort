@@ -1261,6 +1261,7 @@ dependencies = [
  "clap",
  "figment",
  "serde",
+ "serde_json",
  "zbus",
 ]
 
