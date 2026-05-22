@@ -2,6 +2,7 @@ mod awesome;
 mod cli;
 mod commands;
 mod config;
+mod matcher;
 
 use crate::config::Config;
 use thiserror::Error;

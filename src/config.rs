@@ -6,24 +6,20 @@ use serde::{Deserialize, Serialize};
 
 use std::sync::OnceLock;
 
+use crate::matcher::Matcher;
+
 static CONFIG: OnceLock<Config> = OnceLock::new();
 
 #[derive(Debug, Serialize, Deserialize, Clone, Default)]
 pub struct Config {
-    applications: Vec<ApplicationConfig>,
+    pub applications: Vec<ApplicationConfig>,
 }
 
 #[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct ApplicationConfig {
-    name: String,
-    matcher: Matcher,
-    affinity: Affinity,
-}
-
-#[derive(Debug, Serialize, Deserialize, Clone)]
-pub struct Matcher {
-    // WM_CLASS
-    class: Option<String>,
+    pub name: String,
+    pub matcher: Matcher,
+    pub affinity: Affinity,
 }
 
 #[derive(Debug, Serialize, Deserialize, Clone)]

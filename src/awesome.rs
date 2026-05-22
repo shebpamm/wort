@@ -39,11 +39,11 @@ pub struct Awesome {
 
 #[derive(Serialize, Deserialize, Debug)]
 pub struct Client {
-    name: String,
-    class: String,
-    pid: u32,
-    screen: u32,
-    tags: Vec<String>,
+    pub name: String,
+    pub class: String,
+    pub pid: u32,
+    pub screen: u32,
+    pub tags: Vec<String>,
 }
 
 impl Awesome {
