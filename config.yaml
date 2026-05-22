@@ -5,3 +5,9 @@ applications:
     affinity:
       workspace: 0
       monitor: largest
+  - name: wezterm
+    matcher:
+      class: org.wezfurlong.wezterm
+    affinity:
+      workspace: 1
+      monitor: largest
